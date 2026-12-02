@@ -7,6 +7,8 @@ Links to builders of prefab and adu units and other resources to facilitate a gr
 - [https://www.metriconhomes.com](https://www.metriconhomes.com)
 - [https://originstudio.design](https://originstudio.design) solstice floorplan 1200 sq ft
 - [https://www.studio-home.com](https://www.studio-home.com)
+- [https://www.methodhomes.net/predesigned-series/m](Method Homes M2 Series)
+- [https://www.plantprefab.com/models/livinghome-6](Plant Prefab)
 
 ## Related 
 - [https://infinium.inc](https://infinium.inc) solar
